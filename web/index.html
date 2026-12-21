@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EnNunG v2 Ember: UI elements</title>
+<link rel="stylesheet" href="../tokens/tokens.css">
+<link rel="stylesheet" href="elements.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x=".7" y=".7" width="18.6" height="10.6" rx="5.3"/><path d="M7.4 8.4V3.6l5.2 4.8V3.6"/></symbol>
+  <symbol id="g-inv" viewBox="0 0 20 12" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x=".7" y=".7" width="18.6" height="10.6" rx="5.3" fill="currentColor" stroke="currentColor"/><path d="M7.4 8.4V3.6l5.2 4.8V3.6" fill="none" stroke="#000"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1.2-4.2L16.5 4.5a2.1 2.1 0 0 1 3 3L8.2 18.8 4 20z"/><path d="M14.5 6.5l3 3"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 3L3 10.5l7.5 3L13.5 21 21 3z"/><path d="M10.5 13.5L21 3"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M10.3 3.9a2 2 0 0 1 3.4 0l8 13.6A2 2 0 0 1 20 20.5H4a2 2 0 0 1-1.7-3L10.3 3.9z" fill="currentColor"/><path d="M12 9v4.5" stroke="#000" stroke-width="2.2"/><circle cx="12" cy="17" r="1.25" fill="#000" stroke="none"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.8 12.5a9 9 0 0 1 12.4 0M9.2 16a4 4 0 0 1 5.6 0"/><circle cx="12" cy="19.3" r=".9" fill="currentColor"/><path d="M4 3l16 18"/></symbol>
+  <symbol id="i-block" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" stroke="rgb(255 255 255 / 0.3)" stroke-width="2"/><circle cx="8" cy="8" r="6.5" stroke="#fff" stroke-width="2" stroke-dasharray="20.4 40.8" transform="rotate(-90 8 8)"/></symbol>
+</svg>
+
+<section class="group" data-group="glyph" id="glyph">
+  <h2>Glyph and level symbols</h2>
+  <p class="lede">The EnNunG mark is a capsule with an N inside, stroked at 1.4 on a 20 × 12 grid. Ember on the notch and the site, white as a menu-bar template image.</p>
+  <div class="row">
+    <figure><div class="plate" style="height:150px;gap:36px">
+      <svg class="glyph" width="16" height="9.6"><use href="#g"/></svg>
+      <svg class="glyph" width="22" height="13.2"><use href="#g"/></svg>
+      <svg class="glyph" width="44" height="26.4"><use href="#g"/></svg>
+      <svg class="glyph" width="88" height="52.8" style="filter:drop-shadow(0 0 18px rgb(255 170 60 / .45))"><use href="#g"/></svg>
+    </div><figcaption><b>Glyph · ember</b> · 16 / 22 / 44 / 88 pt wide · stroke 1.4 · rx 5.3</figcaption></figure>
+    <figure><div class="plate" style="height:150px;gap:36px">
+      <svg class="glyph white" width="16" height="9.6"><use href="#g"/></svg>
+      <svg class="glyph white" width="22" height="13.2"><use href="#g"/></svg>
+      <svg class="glyph white" width="44" height="26.4"><use href="#g"/></svg>
+      <svg class="glyph white" width="88" height="52.8"><use href="#g"/></svg>
+    </div><figcaption><b>Glyph · white</b> · template image, tinted by macOS</figcaption></figure>
+  </div>
+  <div class="row" style="margin-top:28px">
+    <figure><div class="menubar"><div class="mbitem"><svg class="glyph white" width="20" height="12"><use href="#g"/></svg></div></div><figcaption><b>Idle</b> · 20 × 12 pt</figcaption></figure>
+    <figure><div class="menubar"><div class="mbitem"><svg class="glyph white" width="20" height="12"><use href="#g-inv"/></svg></div></div><figcaption><b>Listening</b> · inverted pill</figcaption></figure>
+    <figure><div class="menubar"><div class="mbitem"><svg class="glyph white" width="20" height="12"><use href="#g"/></svg><span class="mbdot"></span></div></div><figcaption><b>Working</b> · 4 pt dot</figcaption></figure>
+    <figure><div class="menubar"><div class="mbitem"><svg class="glyph white" width="20" height="12"><use href="#g"/></svg><span class="mbpause"><i></i><i></i></span></div></div><figcaption><b>Waiting</b> · pause bars 1.6 × 7</figcaption></figure>
+    <figure><div class="menubar"><div class="mbitem dim"><svg class="glyph white" width="20" height="12"><use href="#g"/></svg></div></div><figcaption><b>Blocked</b> · 35% alpha</figcaption></figure>
+    <figure><div class="menubar"><div class="mbitem off"><svg class="glyph white" width="20" height="12"><use href="#g"/></svg></div></div><figcaption><b>Off</b> · slashed, −32°</figcaption></figure>
+    <figure><div class="menubar"><div class="mbitem open"><svg class="glyph white" width="20" height="12"><use href="#g"/></svg></div></div><figcaption><b>Menu open</b> · 18% highlight</figcaption></figure>
+  </div>
+  <div class="row" style="margin-top:36px">
+    <figure><div class="plate" style="gap:4px;padding:24px 12px">
+      <div class="sym" style="color:var(--l0)"><svg class="ic"><use href="#i-eye"/></svg><span>0 Look</span></div>
+      <div class="sym" style="color:var(--l1)"><svg class="ic"><use href="#i-plus"/></svg><span>1 Create</span></div>
+      <div class="sym" style="color:var(--l2)"><svg class="ic"><use href="#i-pencil"/></svg><span>2 Edit</span></div>
+      <div class="sym" style="color:var(--l3)"><svg class="ic"><use href="#i-plane"/></svg><span>3 Outward</span></div>
+      <div class="sym" style="color:var(--l4)"><svg class="ic"><use href="#i-warn"/></svg><span>4 Critical</span></div>
+    </div><figcaption><b>Levels 0–4</b> · eye · plus.circle · pencil · paperplane · exclamationmark.triangle.fill · 16 pt in rows</figcaption></figure>
+    <figure><div class="plate" style="gap:4px;padding:24px 12px">
+      <div class="sym" style="color:var(--l1)"><svg class="ic"><use href="#i-check"/></svg><span>Done</span></div>
+      <div class="sym" style="color:var(--text-2)"><svg class="ic"><use href="#i-x"/></svg><span>Cancelled</span></div>
+      <div class="sym" style="color:var(--text-2)"><svg class="ic"><use href="#i-block"/></svg><span>Blocked</span></div>
+      <div class="sym" style="color:var(--ember)"><svg class="ic"><use href="#i-wifi"/></svg><span>Wi-Fi off</span></div>
+    </div><figcaption><b>Status</b> · checkmark · xmark · nosign · wifi.slash</figcaption></figure>
+  </div>
+</section>
+
+<section class="group" data-group="capsule" id="capsule">
+  <h2>Notch and capsule</h2>
+  <p class="lede">The capsule grows out of the 185 × 32 pt notch: flat top, 14 pt bottom radius at rest, 34 pt open. Glyph on the left wing, one state word on the right. The dashed outline marks the notch.</p>
+  <div class="row">
+    <figure><div class="screen h1"><div class="capsule rest"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="hold">Hold <kbd>⌥</kbd></span></div></div></div>
+      <figcaption><b>Rest</b> · 313 × 32 pt · r 14</figcaption></figure>
+    <figure><div class="screen h1"><div class="capsule rest" style="width:185px;border-radius:0 0 10px 10px;box-shadow:none"><div class="notch"></div></div></div>
+      <figcaption><b>Hidden</b> · the notch alone, 185 × 32 pt · r 10</figcaption></figure>
+
+    <figure><div class="screen h3"><div class="capsule" style="width:600px"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Listening</span></div>
+      <div class="body"><p class="words"><span class="h">open the pdf Adnan sent</span> <span class="now">yesterday</span> <span class="up">and put it on the left half</span></p><div class="wave" data-n="25"></div></div></div></div>
+      <figcaption><b>Listening</b> · words UI · 600 pt wide · SF Mono 22 · pill r 6 · bars 3 pt, gap 3</figcaption></figure>
+    <figure><div class="screen h3"><div class="capsule" style="width:600px"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Heard</span></div>
+      <div class="body"><p class="words"><span class="h">move the</span> <s>scream shots</s><span class="arrow">→</span><span class="fix">screenshots</span> <span class="h">on my desktop to archive</span></p><div class="wave" data-n="25" data-flat="1"></div></div></div></div>
+      <figcaption><b>Heard</b> · correction: struck at 32% → corrected word in ember</figcaption></figure>
+
+    <figure><div class="screen h2"><div class="capsule" style="width:560px"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Understanding</span></div>
+      <div class="body"><p class="words dim" style="font-size:18px"><span class="h">move the screenshots on my desktop to archive</span></p><div class="breath"><i></i></div></div></div></div>
+      <figcaption><b>Understanding</b> · breathing dot 9 pt, rings 5 / 11 pt</figcaption></figure>
+    <figure><div class="screen h1" style="height:150px"><div class="capsule" style="width:460px"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Acting</span></div>
+      <div class="body"><p class="line1"><span class="muted">Step 2 of 3</span><span class="muted">·</span><span>Move 14 files</span></p><div class="steps-bar"><i class="on"></i><i class="half"></i><i></i></div></div></div></div>
+      <figcaption><b>Acting</b> · 460 pt · SF Pro 15 medium · step bars 44 × 3</figcaption></figure>
+
+    <figure><div class="screen h1"><div class="capsule" style="width:460px"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Done</span></div>
+      <div class="body"><p class="line1"><svg class="ic" style="color:var(--l1)"><use href="#i-check"/></svg><span>Moved 14 files to Archive</span></p></div></div></div>
+      <figcaption><b>Done</b> · ✓ in system green · folds after 1.6 s</figcaption></figure>
+    <figure><div class="screen h1"><div class="capsule" style="width:460px"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Cancelled</span></div>
+      <div class="body"><p class="line1"><svg class="ic muted"><use href="#i-x"/></svg><span class="muted">Cancelled. Nothing ran.</span></p></div></div></div>
+      <figcaption><b>Cancelled</b> · esc twice or hold ⌥ 2 s</figcaption></figure>
+    <figure><div class="screen h1"><div class="capsule" style="width:540px"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12" style="opacity:.45"><use href="#g"/></svg><span class="state">Blocked</span></div>
+      <div class="body"><p class="line1"><svg class="ic muted"><use href="#i-block"/></svg><span>Present mode. I'll only look while you present.</span></p></div></div></div>
+      <figcaption><b>Blocked</b> · Present: anything above Look is blocked, not asked</figcaption></figure>
+  </div>
+</section>
+
+<section class="group" data-group="panel" id="panel">
+  <h2>Approval panel</h2>
+  <p class="lede">The capsule grown into a panel, 560 pt wide, r 34. It waits 30 seconds, then cancels. Approve stays system blue.</p>
+  <div class="row">
+    <figure><div class="screen" style="height:360px"><div class="capsule panel"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Waiting for you</span></div>
+      <div class="pbody">
+        <div class="q"><h3>Move 14 screenshots to Archive?</h3><span class="chip"><span class="d"></span>Balanced</span></div>
+        <div><div class="stepr"><span class="n">1</span><svg class="ic" style="color:var(--l2)"><use href="#i-pencil"/></svg><span>Move 14 files</span><span class="lv" style="color:var(--l2)">2 Edit</span></div></div>
+        <div class="preview"><b>~/Desktop/Screenshot 2026-12-*.png</b>  (14)
+→ ~/Documents/Archive/
+undo file: ~/.ennung/undo/1221-1702.json</div>
+        <p class="why">Asks because Balanced waits from Edit up.</p>
+        <div class="actions"><button class="btn">Cancel <kbd>esc</kbd></button><button class="btn primary">Approve <kbd>⏎</kbd></button></div>
+      </div><div class="timer"><i></i></div></div></div>
+      <figcaption><b>Levels 1–3</b> · question SF Pro Display 20 semibold · preview SF Mono 12, r 10 · buttons 32 pt, r 9 · timer 2 pt</figcaption></figure>
+
+    <figure><div class="screen" style="height:390px"><div class="capsule panel"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Waiting for you</span></div>
+      <div class="pbody">
+        <div class="q"><h3>Run these 3 steps?</h3><span class="chip"><span class="d"></span>Deep work</span></div>
+        <div>
+          <div class="stepr"><span class="n">1</span><svg class="ic" style="color:var(--l0)"><use href="#i-eye"/></svg><span>Find the pdf Adnan sent yesterday</span><span class="lv" style="color:var(--l0)">0 Look</span></div>
+          <div class="stepr"><span class="n">2</span><svg class="ic" style="color:var(--l1)"><use href="#i-plus"/></svg><span>Open Q4-plan.pdf in Preview</span><span class="lv" style="color:var(--l1)">1 Create</span></div>
+          <div class="stepr"><span class="n">3</span><svg class="ic" style="color:var(--l1)"><use href="#i-plus"/></svg><span>Tile Preview to the left half</span><span class="lv" style="color:var(--l1)">1 Create</span></div>
+        </div>
+        <div class="preview">Mail › from: Adnan · yesterday · <b>Q4-plan.pdf</b></div>
+        <p class="why">One approval covers all 3. Steps stop at the first failure.</p>
+        <div class="actions"><button class="btn">Cancel <kbd>esc</kbd></button><button class="btn primary">Approve <kbd>⏎</kbd></button></div>
+      </div><div class="timer"><i style="width:84%"></i></div></div></div>
+      <figcaption><b>Multi-step plan</b> · rows 30 pt, hairline 8% between</figcaption></figure>
+
+    <figure><div class="screen" style="height:360px"><div class="capsule panel"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Waiting for you</span></div>
+      <div class="pbody">
+        <div class="warn"><svg class="ic"><use href="#i-warn"/></svg>Critical</div>
+        <div class="q"><h3>Empty the Trash?</h3><span class="chip"><span class="d"></span>Balanced</span></div>
+        <div class="preview"><b>412 items</b> · 3.1 GB</div>
+        <p class="why" style="color:var(--text-2)">This can't be undone by EnNunG.</p>
+        <div class="actions"><span class="note">Voice can't approve this one.</span><button class="btn">Cancel <kbd>esc</kbd></button><button class="btn primary"><svg class="ring"><use href="#i-ring"/></svg>Approve · hold <kbd>⏎</kbd></button></div>
+      </div><div class="timer"><i style="width:40%"></i></div></div></div>
+      <figcaption><b>Level 4</b> · hold ⏎ 1 s or click · ring 16 pt, 2 pt stroke, fills clockwise</figcaption></figure>
+
+    <figure><div class="screen" style="height:360px"><div class="capsule panel"><div class="notch"></div><div class="wings"><svg class="glyph" width="20" height="12"><use href="#g"/></svg><span class="state">Which one?</span></div>
+      <div class="pbody" style="gap:10px">
+        <div class="q" style="margin-bottom:4px"><h3>Which Projects folder?</h3></div>
+        <div class="opt focus"><span class="k">1</span><span>~/Documents/Projects</span><span class="m">opened today</span></div>
+        <div class="opt"><span class="k">2</span><span>~/Code/Projects</span><span class="m">last week</span></div>
+        <div class="opt"><span class="k">3</span><span>~/Desktop/Old/Projects</span><span class="m">March</span></div>
+        <div class="actions" style="margin-top:6px"><span class="note">Press or say a number, or click one</span><button class="btn">Cancel <kbd>esc</kbd></button></div>
+      </div></div></div>
+      <figcaption><b>Which one?</b> · options 40 pt, r 10 · key 22 pt, r 6 · focus ring 3 pt ember 15%</figcaption></figure>
+  </div>
+</section>
+
+<section class="group" data-group="menu" id="menu">
+  <h2>Menu bar menu and controls</h2>
+  <p class="lede">The menu keeps macOS dark styling. Ember marks state only: the chosen mode and the wake phrase switch.</p>
+  <div class="row">
+    <figure><div class="screen menuwrap" style="background:var(--ink-1)">
+      <div class="menubar" style="position:absolute;top:0;left:0;right:0;border-radius:0;border-width:0 0 1px;justify-content:flex-end;gap:14px;font-size:13px;z-index:3">
+        <span class="muted">Wi-Fi</span><div class="mbitem open"><svg class="glyph white" width="20" height="12"><use href="#g"/></svg></div><span class="muted">Mon 21 Dec 17:02</span></div>
+      <div class="menu" style="top:30px;left:260px;z-index:3">
+        <div class="mi hdr">EnNunG · Ready</div>
+        <div class="sep"></div>
+        <div class="mi hi">Mode<span class="r">Balanced ▸</span></div>
+        <div class="mi">Listen for the wake phrase<span class="sw"></span></div>
+        <div class="mi">Talk back<span class="tick">✓</span></div>
+        <div class="sep"></div>
+        <div class="mi">On screen…</div>
+        <div class="mi">Recent<span class="r">▸</span></div>
+        <div class="mi">Undo last move</div>
+        <div class="mi">Open logs</div>
+        <div class="sep"></div>
+        <div class="mi">Quit EnNunG<span class="r">⌘Q</span></div>
+      </div>
+      <div class="menu" style="top:63px;left:506px;width:128px;z-index:4">
+        <div class="mi">Easy</div>
+        <div class="mi">Balanced<span class="tick">✓</span></div>
+        <div class="mi">Deep work</div>
+        <div class="mi">Present</div>
+      </div>
+    </div><figcaption><b>Glyph menu</b> · 250 pt · r 10 · rows 24 pt · SF Pro 13 · separators 1 pt 16%</figcaption></figure>
+    <div style="display:flex;flex-direction:column;gap:36px;padding-top:24px">
+      <figure><div class="seg"><span>Easy</span><span class="on">Balanced</span><span>Deep work</span><span>Present</span></div><figcaption><b>Mode control</b> · 30 pt track, r 9 · segment r 7</figcaption></figure>
+      <figure><div class="seg"><span>Easy</span><span>Balanced</span><span>Deep work</span><span class="on">Present</span></div><figcaption><b>Mode control</b> · Present chosen</figcaption></figure>
+      <figure><div style="display:flex;gap:16px"><span class="key"><kbd>⌥</kbd>Hold</span><span class="key pressed"><kbd>⌥</kbd>Listening</span></div><figcaption><b>Key hint</b> · 28 pt, r 8 · at rest and held</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="group" data-group="tokens" id="tokens">
+  <h2>Colour and type</h2>
+  <p class="lede">Read live from tokens.css. Level colours mean risk and nothing else.</p>
+  <div class="sw-grid" id="swatches"></div>
+  <div class="tscale">
+    <span class="cap">SF Pro Display · 20 · semibold · −1.2%</span><span style="font:600 20px var(--font-display);letter-spacing:-0.012em">Move 14 screenshots to Archive?</span>
+    <span class="cap">SF Mono · 22 · regular</span><span class="words" style="text-align:left"><span class="h">open the pdf</span> <span class="now">Adnan</span> <span class="up">sent</span></span>
+    <span class="cap">SF Pro Text · 15 · medium</span><span style="font:500 15px var(--font)">Step 2 of 3 · Move 14 files</span>
+    <span class="cap">SF Pro Text · 14 · regular</span><span style="font:14px var(--font)">Open Q4-plan.pdf in Preview</span>
+    <span class="cap">SF Pro Text · 13 · regular</span><span style="font:13px var(--font)">Listen for the wake phrase</span>
+    <span class="cap">SF Pro Text · 12 · medium · 60%</span><span class="state">Waiting for you</span>
+    <span class="cap">SF Mono · 12 · regular · 60%</span><span style="font:12px var(--mono);color:var(--text-2)">~/Documents/Archive/</span>
+    <span class="cap">SF Mono · 11 · regular · 32%</span><span style="font:11px var(--mono);color:var(--text-3)">esc ⏎ · captions</span>
+  </div>
+</section>
+
+<script>
+  const only = new URLSearchParams(location.search).get("only");
+  if (only) document.querySelectorAll(".group").forEach(g => { if (g.dataset.group !== only) g.remove(); });
+  document.querySelectorAll(".wave").forEach(w => {
+    const n = +w.dataset.n, flat = w.dataset.flat;
+    for (let i = 0; i < n; i++) {
+      const env = Math.sin(Math.PI * (i + 0.5) / n);
+      const h = flat ? 4 : Math.max(4, Math.round(26 * env * (0.45 + 0.55 * Math.abs(Math.sin(i * 1.7 + 0.6)))));
+      const b = document.createElement("i"); b.style.height = h + "px"; if (flat) b.style.opacity = 0.5; w.appendChild(b);
+    }
+  });
+  const sw = document.getElementById("swatches");
+  if (sw) {
+    const names = ["ink","ink-1","ink-2","ink-3","line","line-2","text","text-2","text-3","text-4","ember","ember-soft","ember-ink","glow","glow-deep","dusk","l0","l1","l2","l3","l4","approve"];
+    const cs = getComputedStyle(document.documentElement);
+    names.forEach(n => {
+      const v = cs.getPropertyValue("--" + n).trim();
+      sw.insertAdjacentHTML("beforeend", `<div class="swatch"><i style="background:var(--${n})"></i><b>--${n}</b><span>${v}</span></div>`);
+    });
+  }
+</script>
+</body>
+</html>
